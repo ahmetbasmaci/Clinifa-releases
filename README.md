@@ -9,19 +9,19 @@
 
 | حزمة البرنامج | رقم الإصدار | الحجم | التوافق | رابط التحميل المباشر الدائم |
 | :--- | :--- | :--- | :--- | :--- |
-| **Clinifa Setup (أحدث إصدار دائم)** | **v1.0.13** | **65.63 MB** | Windows 10 / 11 (64-bit) | [⬇️ تحميل الإصدار الأخير (رابط دائم)](https://github.com/ahmetbasmaci/Clinifa-releases/releases/latest/download/Clinifa_Setup.exe) |
-| **Clinifa Setup (v1.0.13)** | **v1.0.13** | **65.63 MB** | Windows 10 / 11 (64-bit) | [⬇️ تحميل ملف Clinifa_Setup_v1.0.13.exe](https://github.com/ahmetbasmaci/Clinifa-releases/releases/download/v1.0.13/Clinifa_Setup_v1.0.13.exe) |
+| **Clinifa Setup (أحدث إصدار دائم)** | **v1.0.14** | **65.54 MB** | Windows 10 / 11 (64-bit) | [⬇️ تحميل الإصدار الأخير (رابط دائم)](https://github.com/ahmetbasmaci/Clinifa-releases/releases/latest/download/Clinifa_Setup.exe) |
+| **Clinifa Setup (v1.0.14)** | **v1.0.14** | **65.54 MB** | Windows 10 / 11 (64-bit) | [⬇️ تحميل ملف Clinifa_Setup_v1.0.14.exe](https://github.com/ahmetbasmaci/Clinifa-releases/releases/download/v1.0.14/Clinifa_Setup_v1.0.14.exe) |
 
 ---
 
 ### 🛡️ بصمة التحقق الرقمية (SHA-256 Checksum):
 ```text
-4270D06C46D19ED435EBB10693AA8839BA46F3E0BCE889228FBBA50282DB4AC9
+080D971C0D9E3E6E3DF8FD8D6C983701AF39E791D71BB9EF496DCDDFC64452EC
 ```
 
 للتحقق من سلامة الملف عبر PowerShell بعد التحميل:
 ```powershell
-Get-FileHash -Path "Clinifa_Setup_v1.0.13.exe" -Algorithm SHA256
+Get-FileHash -Path "Clinifa_Setup_v1.0.14.exe" -Algorithm SHA256
 ```
 
 ---
